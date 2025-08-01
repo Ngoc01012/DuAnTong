@@ -118,6 +118,9 @@
       <Properties>
         <Property name="text" type="java.lang.String" value="QU&#x1ea2;N L&#xdd; T&#xc0;I KHO&#x1ea2;N"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnQLTKActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JButton" name="btnQLDV">
       <Properties>
@@ -145,8 +148,14 @@
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtTen">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="admin01"/>
+      </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtVaiTro">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ad123"/>
+      </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="jLabel3">
       <Properties>

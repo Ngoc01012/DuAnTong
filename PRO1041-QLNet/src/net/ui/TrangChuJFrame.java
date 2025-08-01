@@ -6,6 +6,7 @@ package net.ui;
 
 import java.awt.Image;
 import javax.swing.ImageIcon;
+import net.ui.manager.QuanLyTaiKhoanJDialog;
 import net.utils.GlobalState;
 
 /**
@@ -68,6 +69,11 @@ public class TrangChuJFrame extends javax.swing.JFrame {
         });
 
         btnQLTK.setText("QUẢN LÝ TÀI KHOẢN");
+        btnQLTK.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnQLTKActionPerformed(evt);
+            }
+        });
 
         btnQLDV.setText("QUẢN LÝ DỊCH VỤ");
 
@@ -82,6 +88,10 @@ public class TrangChuJFrame extends javax.swing.JFrame {
         jLabel1.setText("Tên:");
 
         jLabel2.setText("Vai trò: ");
+
+        txtTen.setText("admin01");
+
+        txtVaiTro.setText("ad123");
 
         jLabel3.setFont(new java.awt.Font("Times New Roman", 1, 18)); // NOI18N
         jLabel3.setForeground(new java.awt.Color(0, 153, 255));
@@ -169,6 +179,12 @@ public class TrangChuJFrame extends javax.swing.JFrame {
         MayJDialog may = new MayJDialog(this, rootPaneCheckingEnabled);
         may.setVisible(true);        
     }//GEN-LAST:event_btnQLMayActionPerformed
+
+    private void btnQLTKActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnQLTKActionPerformed
+        this.dispose();
+        QuanLyTaiKhoanJDialog quanLi = new QuanLyTaiKhoanJDialog(this,rootPaneCheckingEnabled);
+        quanLi.setVisible(true);
+    }//GEN-LAST:event_btnQLTKActionPerformed
 
     /**
      * @param args the command line arguments
